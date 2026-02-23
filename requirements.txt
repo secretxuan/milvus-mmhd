@@ -1,0 +1,22 @@
+# Milvus RAG 实操项目依赖
+
+# Milvus Python SDK
+pymilvus==2.6.6
+
+# HTTP 客户端
+requests>=2.31.0
+httpx>=0.27.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# 文档处理（可选，用于加载各种格式的文档）
+# pypdf>=3.17.0
+# python-docx>=1.1.0
+# openpyxl>=3.1.0
+
+# 进度条（可选）
+tqdm>=4.66.0
+
+# 类型提示
+typing-extensions>=4.9.0
